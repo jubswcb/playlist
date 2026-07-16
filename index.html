@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music App</title>
+
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #4b0082);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 10px black;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+h2 span {
+    color: #ff4da6;
+}
+
+input {
+    width: 280px;
+    padding: 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input::placeholder {
+    color: #777;
+}
+
+#button {
+    width: 200px;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff4da6;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#button:hover {
+    background-color: #ff1a8c;
+    transform: scale(1.05);
+}
+    </style>
+</head>
+<body>
+    <h1>Music App 🎵</h1>
+    <h2>Preencha o campo abaixo:</h2>
+    <input type="text" id="nomeUsuario" placeholder="Nome de usuário">
+    <br>
+    <a href="playlist.html"><button onclick="entrar()" id="button">Entrar</button></a>
+    <script src="script.js"></script>
+</body>
+</html>
